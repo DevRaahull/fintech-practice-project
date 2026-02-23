@@ -1,0 +1,43 @@
+.table-container {
+  padding: 20px;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.transaction-table th {
+  background: #1e293b;
+  color: white;
+  text-align: left;
+  padding: 12px;
+}
+
+.transaction-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.transaction-table tr:hover {
+  background: #f1f5f9;
+}
+
+/* Status Colors */
+.success {
+  color: green;
+  font-weight: bold;
+}
+
+.failed {
+  color: red;
+  font-weight: bold;
+}
+
+.pending {
+  color: orange;
+  font-weight: bold;
+}
